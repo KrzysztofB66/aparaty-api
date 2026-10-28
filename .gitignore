@@ -1,0 +1,27 @@
+
+# Zależności Node.js
+node_modules/
+
+# Zmienne środowiskowe i sekrety
+.env
+.env.*
+
+# Wyjątek dla przykładowej konfiguracji
+!.env.example
+
+# Lokalna baza SQLite
+data/*.db
+data/*.db-*
+
+# Logi
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Pliki edytora
+.vscode/
+.idea/

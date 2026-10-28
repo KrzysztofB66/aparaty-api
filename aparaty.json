@@ -1,0 +1,113 @@
+
+[
+  {
+    "id": 1,
+    "nazwa": "Canon R5 Mark II",
+    "producent": "Canon",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "45 MP",
+    "cena": 22000,
+    "opis": "Profesjonalny aparat z wysoką rozdzielczością, szybkim zdjęciami seryjnymi i zaawansowanym autofokusem. Matryca pełnoklatkowa CMOS.",
+    "obiektywy": ["Canon RF 24-70mm F2.8 L IS USM", "Canon RF 50mm F1.8 STM"],
+    "zdjecie": "/images/CanonR5MarkII.jpg"
+  },
+  {
+    "id": 2,
+    "nazwa": "Sony A7 V",
+    "producent": "Sony",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "33 MP",
+    "cena": 15000,
+    "opis": "Aparat hybrydowy z matrycą Exmor RS CMOS, zaawansowanym rozpoznawaniem obiektów i szybkim fotografowaniem seryjnym.",
+    "obiektywy": ["Sony FE 24-70mm F2.8 GM II", "Sony FE 50mm F1.8"],
+    "zdjecie": "/images/SonyA7V.jpg"
+  },
+  {
+    "id": 3,
+    "nazwa": "Canon R6 Mark III",
+    "producent": "Canon",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "32,5 MP",
+    "cena": 14500,
+    "opis": "Aparat pełnoklatkowy przeznaczony do fotografii i filmowania. Łączy wysoką rozdzielczość z szybkim autofokusem.",
+    "obiektywy": ["Canon RF 24-105mm F4 L IS USM", "Canon RF 50mm F1.8 STM"],
+    "zdjecie": "/images/CanonR6MarkIII.jpg"
+  },
+  {
+    "id": 4,
+    "nazwa": "Nikon Z6 III",
+    "producent": "Nikon",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "24,5 MP",
+    "cena": 11500,
+    "opis": "Aparat z matrycą pełnoklatkową CMOS, szybkim autofokusem i możliwością nagrywania filmów w wysokiej jakości.",
+    "obiektywy": ["NIKKOR Z 24-70mm f/4 S", "NIKKOR Z 50mm f/1.8 S"],
+    "zdjecie": "/images/NikonZ6III.jpg"
+  },
+  {
+    "id": 5,
+    "nazwa": "Nikon Z9",
+    "producent": "Nikon",
+    "typ": "Profesjonalny bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "45,7 MP",
+    "cena": 24000,
+    "opis": "Profesjonalny aparat z matrycą pełnoklatkową, zaawansowanym śledzeniem obiektów i fotografowaniem seryjnym do 120 klatek na sekundę w wybranym trybie.",
+    "obiektywy": ["NIKKOR Z 24-70mm f/2.8 S", "NIKKOR Z 70-200mm f/2.8 VR S"],
+    "zdjecie": "/images/NikonZ9.jpg"
+  },
+  {
+    "id": 6,
+    "nazwa": "Nikon Z8",
+    "producent": "Nikon",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "45,7 MP",
+    "cena": 18000,
+    "opis": "Wysokiej klasy aparat z matrycą pełnoklatkową, zaawansowanym autofokusem i nagrywaniem filmów w rozdzielczości 8K.",
+    "obiektywy": ["NIKKOR Z 24-70mm f/2.8 S", "NIKKOR Z 50mm f/1.8 S"],
+    "zdjecie": "/images/NikonZ8.jpg"
+  },
+  {
+    "id": 7,
+    "nazwa": "Canon R6 Mark II",
+    "producent": "Canon",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "24,2 MP",
+    "cena": 8500,
+    "opis": "Aparat z matrycą pełnoklatkową CMOS, szybkim fotografowaniem seryjnym i zaawansowanym autofokusem. Obsługuje nagrywanie filmów 4K.",
+    "obiektywy": ["Canon RF 24-105mm F4 L IS USM", "Canon RF 50mm F1.8 STM"],
+    "zdjecie": "/images/CanonR6MarkII.jpg"
+  },
+  {
+    "id": 8,
+    "nazwa": "Nikon Z6 II",
+    "producent": "Nikon",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "24,5 MP",
+    "cena": 6500,
+    "opis": "Aparat z matrycą pełnoklatkową CMOS, dwoma gniazdami kart pamięci i stabilizacją obrazu w korpusie.",
+    "obiektywy": ["NIKKOR Z 24-70mm f/4 S", "NIKKOR Z 50mm f/1.8 S"],
+    "zdjecie": "/images/NikonZ6II.jpg"
+  },
+  {
+    "id": 9,
+    "nazwa": "Fujifilm X-T5",
+    "producent": "Fujifilm",
+    "typ": "Bezlusterkowiec APS-C",
+    "rozdzielczosc": "40,2 MP",
+    "cena": 7500,
+    "opis": "Aparat z matrycą APS-C X-Trans CMOS 5 HR, stabilizacją obrazu w korpusie i charakterystycznymi symulacjami filmów Fujifilm.",
+    "obiektywy": ["Fujinon XF 16-80mm F4 R OIS WR", "Fujinon XF 35mm F2 R WR"],
+    "zdjecie": "/images/FujifilmXT5.jpg"
+  },
+  {
+    "id": 10,
+    "nazwa": "Sony A7 III",
+    "producent": "Sony",
+    "typ": "Bezlusterkowiec pełnoklatkowy",
+    "rozdzielczosc": "24,2 MP",
+    "cena": 5500,
+    "opis": "Popularny aparat pełnoklatkowy z matrycą CMOS, stabilizacją obrazu w korpusie i autofokusem z wykrywaniem fazy.",
+    "obiektywy": ["Sony FE 28-70mm F3.5-5.6 OSS", "Sony FE 50mm F1.8"],
+    "zdjecie": "/images/SonyA7III.jpg"
+  }
+]
