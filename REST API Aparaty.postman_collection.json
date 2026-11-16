@@ -1,0 +1,530 @@
+{
+  "info": {
+    "_postman_id": "9292454b-1002-4d54-9ae4-021074c479a6",
+    "name": "REST API Aparaty",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60223706",
+    "_collection_link": "https://go.postman.co/collection/60223706-9292454b-1002-4d54-9ae4-021074c479a6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Wszystkie aparaty json",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Wszystkie aparaty yaml",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/xml"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Jeden aparat",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Obiektywy aparatu",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/1/obiektywy",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "1",
+            "obiektywy"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Konkretny obiektyw aparatu",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/1/obiektywy/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "1",
+            "obiektywy",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "dodaj nowy aparat basic authentication",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "admin",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "haslo123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nazwa\": \"Sony A7 IV\",\n  \"producent\": \"Sony\",\n  \"typ\": \"Bezlusterkowiec\",\n  \"rozdzielczosc\": \"33 MP\",\n  \"cena\": 11499,\n  \"opis\": \"Pelna klatka do zdjec i wideo\",\n  \"zdjecie\": \"sony_a7iv.jpg\",\n  \"obiektywy\": [\n    \"Sony FE 24-70mm f/2.8 GM II\",\n    \"Sony FE 50mm f/1.8\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Edytuj aparat (Basic Auth)",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "admin",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "haslo123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nazwa\": \"Sony A7 IV (Zaktualizowany)\",\n  \"producent\": \"Sony\",\n  \"typ\": \"Bezlusterkowiec\",\n  \"rozdzielczosc\": \"33 MP\",\n  \"cena\": 10999,\n  \"opis\": \"Nowa nizsza cena\",\n  \"zdjecie\": \"sony_a7iv.jpg\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dodaj obiektyw do aparatu (Basic Auth)",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "admin",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "haslo123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nazwa\": \"Sigma 35mm f/1.4 DG DN Art\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/1/obiektywy",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "1",
+            "obiektywy"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Usuń obiektyw z aparatu (Basic Auth)",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "admin",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "haslo123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/1/obiektywy/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "1",
+            "obiektywy",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Usuń aparat (Basic Auth)",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "admin",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "haslo123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "401 bez hasla",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nazwa\": \"Canon R6\",\n  \"producent\": \"Canon\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 bez wymaganych pól",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "admin",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "haslo123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"cena\": 5000\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "404 nieistniejące ID",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "406 Nieobsługiwany naglowek Accept",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "text/html"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
