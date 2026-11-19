@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    container_name: aparaty-api
+    ports:
+      - "3000:3000"
+    volumes:
+      - aparaty_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  aparaty_data:

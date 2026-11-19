@@ -1,7 +1,12 @@
-
-const Database = require("better-sqlite3");
 const path = require("path");
 const fs = require("fs");
+
+let Database;
+try {
+    Database = require("node:sqlite").DatabaseSync;
+} catch (err) {
+    Database = require("better-sqlite3");
+}
 
 const dataDir = path.join(__dirname, "..", "data");
 
@@ -13,7 +18,7 @@ const db = new Database(
     path.join(dataDir, "aparaty.db")
 );
 
-db.pragma("foreign_keys = ON");
+db.exec("PRAGMA foreign_keys = ON;");
 
 db.exec(`
     CREATE TABLE IF NOT EXISTS aparaty (
@@ -63,19 +68,20 @@ if (liczbaAparatow === 0) {
         VALUES (?, ?)
     `);
 
-    const importuj = db.transaction(() => {
-        for (const aparat of aparaty) {
-            dodajAparat.run(
-                aparat.id,
-                aparat.nazwa,
-                aparat.producent,
-                aparat.typ,
-                aparat.rozdzielczosc,
-                aparat.cena,
-                aparat.opis,
-                aparat.zdjecie
-            );
+    db.exec("BEGIN");
+    for (const aparat of aparaty) {
+        dodajAparat.run(
+            aparat.id,
+            aparat.nazwa,
+            aparat.producent,
+            aparat.typ || null,
+            aparat.rozdzielczosc || null,
+            aparat.cena || null,
+            aparat.opis || null,
+            aparat.zdjecie || null
+        );
 
+        if (Array.isArray(aparat.obiektywy)) {
             for (const obiektyw of aparat.obiektywy) {
                 dodajObiektyw.run(
                     aparat.id,
@@ -83,10 +89,10 @@ if (liczbaAparatow === 0) {
                 );
             }
         }
-    });
+    }
+    db.exec("COMMIT");
 
-    importuj();
-    console.log(`Zaimportowano ${aparaty.length} aparatów.`);
+    console.log("Zaimportowano " + aparaty.length + " aparatow.");
 }
 
 module.exports = db;

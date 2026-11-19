@@ -39,7 +39,7 @@
         "header": [
           {
             "key": "Accept",
-            "value": "application/xml"
+            "value": "application/yaml"
           }
         ],
         "url": {
@@ -68,7 +68,7 @@
           }
         ],
         "url": {
-          "raw": "http://localhost:3000/api/aparaty/1",
+          "raw": "http://localhost:3000/api/aparaty/2",
           "protocol": "http",
           "host": [
             "localhost"
@@ -77,62 +77,7 @@
           "path": [
             "api",
             "aparaty",
-            "1"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "Obiektywy aparatu",
-      "request": {
-        "method": "GET",
-        "header": [
-          {
-            "key": "Accept",
-            "value": "application/json"
-          }
-        ],
-        "url": {
-          "raw": "http://localhost:3000/api/aparaty/1/obiektywy",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "3000",
-          "path": [
-            "api",
-            "aparaty",
-            "1",
-            "obiektywy"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "Konkretny obiektyw aparatu",
-      "request": {
-        "method": "GET",
-        "header": [
-          {
-            "key": "Accept",
-            "value": "application/json"
-          }
-        ],
-        "url": {
-          "raw": "http://localhost:3000/api/aparaty/1/obiektywy/1",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "3000",
-          "path": [
-            "api",
-            "aparaty",
-            "1",
-            "obiektywy",
-            "1"
+            "2"
           ]
         }
       },
@@ -230,7 +175,7 @@
           }
         },
         "url": {
-          "raw": "http://localhost:3000/api/aparaty/1",
+          "raw": "http://localhost:3000/api/aparaty/2",
           "protocol": "http",
           "host": [
             "localhost"
@@ -239,7 +184,7 @@
           "path": [
             "api",
             "aparaty",
-            "1"
+            "2"
           ]
         }
       },
@@ -284,7 +229,7 @@
           }
         },
         "url": {
-          "raw": "http://localhost:3000/api/aparaty/1/obiektywy",
+          "raw": "http://localhost:3000/api/aparaty/2/obiektywy",
           "protocol": "http",
           "host": [
             "localhost"
@@ -293,8 +238,63 @@
           "path": [
             "api",
             "aparaty",
-            "1",
+            "2",
             "obiektywy"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Obiektywy aparatu",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/2/obiektywy",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "2",
+            "obiektywy"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Konkretny obiektyw aparatu",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/aparaty/2/obiektywy/35",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "aparaty",
+            "2",
+            "obiektywy",
+            "35"
           ]
         }
       },
@@ -326,7 +326,7 @@
           }
         ],
         "url": {
-          "raw": "http://localhost:3000/api/aparaty/1/obiektywy/1",
+          "raw": "http://localhost:3000/api/aparaty/2/obiektywy/35",
           "protocol": "http",
           "host": [
             "localhost"
@@ -335,9 +335,9 @@
           "path": [
             "api",
             "aparaty",
-            "1",
+            "2",
             "obiektywy",
-            "1"
+            "35"
           ]
         }
       },
@@ -369,7 +369,7 @@
           }
         ],
         "url": {
-          "raw": "http://localhost:3000/api/aparaty/1",
+          "raw": "http://localhost:3000/api/aparaty/2",
           "protocol": "http",
           "host": [
             "localhost"
@@ -378,7 +378,7 @@
           "path": [
             "api",
             "aparaty",
-            "1"
+            "2"
           ]
         }
       },
